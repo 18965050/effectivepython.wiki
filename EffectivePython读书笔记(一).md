@@ -190,7 +190,7 @@ print(chile_len_set)
 ### Item 8: 避免在list compression中使用多于两个以上的表达式
 
 ### Item 9: 对于comprehension结果很大时,考虑使用generator
-只需要对comprehension外面加上`()`,就可以转换成generator对象, 可通过`.next()`方法进行迭代访问. 
+只需要对comprehension将`[]`换成`()`,就可以转换成generator对象, 可通过`.next()`方法进行迭代访问. 
 ```python
 import random
 with open('./tmp/my_file.txt', 'w') as f:
